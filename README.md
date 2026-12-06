@@ -1,4 +1,4 @@
-# MSGI ONE Project Evaluator – Website
+# ProjectLens - Project Evaluator – Website
 
 A single-page website (one file, `index.html`) for the Project Evaluator API. No build step and no installs.
 
